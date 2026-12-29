@@ -1,0 +1,7 @@
+{
+  "name": "Math Cards",
+  "short_name": "Math Cards",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone"
+}
