@@ -1,6 +1,6 @@
 // Offline mode. The build fills in the version and the file list (see vite.config.ts).
-const CACHE = 'math-cards-ddfd8f71c0ea';
-const FILES = ["./","apple-touch-icon.png","assets/aistudio/back-home-from-video_5023d965.wav","assets/aistudio/completed-from-video_eecb3910.wav","assets/aistudio/count-tick_54942e5a.wav","assets/aistudio/right-from-video_37b2a917.wav","assets/aistudio/start-game-from-video_90b52275.wav","assets/aistudio/wrong-from-video_2a055b0f.wav","assets/index-DrP5cdGB.js","assets/index-DuVguyeL.css","icon-192.png","icon-32.png","manifest.json"];
+const CACHE = 'math-cards-a57918243f6e';
+const FILES = ["./","apple-touch-icon.png","assets/aistudio/back-home-from-video_5023d965.wav","assets/aistudio/completed-from-video_eecb3910.wav","assets/aistudio/count-tick_54942e5a.wav","assets/aistudio/right-from-video_37b2a917.wav","assets/aistudio/start-game-from-video_90b52275.wav","assets/aistudio/wrong-from-video_2a055b0f.wav","assets/index-88JFDxSm.js","assets/index-BGl3VxrI.css","icon-192.png","icon-32.png","manifest.json"];
 
 self.addEventListener('install', (event) => {
   // 'reload' skips the browser's own saved copies, which can be ten minutes old
